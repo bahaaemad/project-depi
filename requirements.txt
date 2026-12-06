@@ -1,0 +1,4 @@
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+fpdf2>=2.7.9
+playwright>=1.48.0

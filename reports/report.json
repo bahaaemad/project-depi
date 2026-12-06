@@ -1,0 +1,27 @@
+{
+  "target_url": "https://0a3000460491771a807c30f600890054.web-security-academy.net/",
+  "timestamp": "2026-12-06T14:53:59",
+  "fingerprint": {
+    "server": "Unknown / Hidden",
+    "x_powered_by": "Not disclosed",
+    "frameworks": [
+      "Undetermined"
+    ],
+    "evidence": []
+  },
+  "total_findings": 1,
+  "findings": [
+    {
+      "type": "Reflected XSS",
+      "endpoint": "GET /",
+      "location": "form:search",
+      "payload": "<script>alert('vid1820c4a')</script>",
+      "status_codes": [
+        200
+      ],
+      "url": "https://0a3000460491771a807c30f600890054.web-security-academy.net/",
+      "reason": "Executable XSS context confirmed in HTML DOM (unique marker fired)",
+      "severity": "High"
+    }
+  ]
+}

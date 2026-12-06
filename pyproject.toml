@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vulninsight"
+version = "4.1.0"
+description = "Fast CLI web vulnerability scanner (Reflected/Stored/DOM XSS & Error/Boolean/Time-Based SQLi) with PDF/TXT/JSON reporting"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "requests>=2.31.0",
+    "beautifulsoup4>=4.12.0",
+    "fpdf2>=2.7.9",
+    "playwright>=1.48.0",
+]
+
+[project.scripts]
+vulninsight = "vulninsight.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["vulninsight*"]
+
+[tool.setuptools.package-data]
+vulninsight = ["payloads/*.txt"]
